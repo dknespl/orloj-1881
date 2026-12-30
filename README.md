@@ -1,7 +1,8 @@
-# Olomoucký orloj podle návrhu z roku 1881
+# Přestěhováno
 
-Interaktivní 3D model hodinového stroje, který pro olomouckou radnici navrhl Jan Norbert Holub. Zkušební nasazení pracovní rekonstrukce, výkresy ještě nejsou schválené k výrobě.
+Model orloje podle návrhu z roku 1881 je teď součástí rozcestníku všech podob olomouckého orloje:
+**<https://dknespl.github.io/olomoucky-orloj/1881/>**
 
-**[Otevřít model](https://dknespl.github.io/orloj-1881/)** (asi 10 MB, stačí prohlížeč s WebGL, čeština a angličtina)
+Tahle adresa jen přesměrovává.
 
-© 2026 David Knespl. Mapa Země Natural Earth (volné dílo), základní modely postav Blender Studio (CC0), vykreslování [three.js](https://threejs.org/) (licence MIT).
+© 2026 David Knespl
